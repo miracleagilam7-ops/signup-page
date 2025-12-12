@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup System</title>
+    <link rel="stylesheet" href="./test.css">
+</head>
+<body>
+    <div class="wrapper">
+      <div class="title-text">
+        <div class="title login">Login Form</div>
+        <div class="title signup">Signup Form</div>
+      </div>
+
+      <div class="form-container">
+        <div class="slide-controls">
+          <input type="radio" name="slide" id="login" checked>
+          <input type="radio" name="slide" id="signup">
+          <label for="login" class="slide login">Login</label>
+          <label for="signup" class="slide signup">Signup</label>
+          <div class="slider-tab"></div>
+        </div>
+
+        <div class="form-inner">
+          <form action="#" class="login" id="loginForm">
+            <div class="field">
+              <input type="text" id="li_email" placeholder="Email Address" required>
+            </div>
+            <div class="field">
+              <input type="password" id="li_pass" placeholder="Password" required>
+            </div>
+            <div class="pass-link"><a href="#">Forgot password?</a></div>
+            <div class="field btn">
+              <div class="btn-layer"></div>
+              <input type="submit" value="Login">
+            </div>
+            <div class="signup-link">Not a member? <a href="">Signup now</a></div>
+          </form>
+
+          <form action="#" class="signup" id="signupForm">
+            <div class="field">
+              <input type="text" id="su_email" placeholder="Email Address" required>
+            </div>
+            <div class="field">
+              <input type="password" id="su_pass" placeholder="Password" required>
+            </div>
+            <div class="field">
+              <input type="password" id="su_pass2" placeholder="Confirm password" required>
+            </div>
+            <div class="field btn">
+              <div class="btn-layer"></div>
+              <input type="submit" value="Signup">
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div id="dashboard" style="display:none; text-align:center; color:white;">
+        <h1>Welcome <span id="user_name"></span></h1>
+        <button onclick="logout()" style="padding:10px 20px; margin-top:20px; cursor:pointer;">Logout</button>
+    </div>
+ <script src="./test.js"></script>
+    </body>
+</html>
